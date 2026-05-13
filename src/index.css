@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #22d3ee;
+  --color-secondary: #ec4899;
+  --color-accent: #3b0764;
+  --color-bg-dark: #020205;
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--color-bg-dark)] text-gray-100 font-sans selection:bg-cyan-500/30 overflow-hidden;
+    background: #020205;
+  }
+}
+
+@utility glass {
+  @apply bg-white/3 backdrop-blur-xl border border-white/8;
+}
+
+@utility glass-card {
+  @apply glass rounded-2xl transition-all duration-300 hover:bg-white/5 hover:border-white/15;
+}
+
+@utility mood-gradient {
+  background: radial-gradient(circle at top right, #3b0764, transparent), 
+              radial-gradient(circle at bottom left, #083344, transparent);
+}
+
+@utility neon-glow-cyan {
+  box-shadow: 0 0 15px rgba(34, 211, 238, 0.3);
+  border: 1px solid rgba(34, 211, 238, 0.5);
+}
+
+@utility neon-text-pink {
+  text-shadow: 0 0 10px rgba(236, 72, 153, 0.6);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  @apply bg-white/10 rounded-full hover:bg-white/20;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 to-pink-500;
+}

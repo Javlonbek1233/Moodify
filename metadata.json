@@ -1,0 +1,6 @@
+{
+  "name": "Moodify",
+  "description": "AI-powered music platform that detects your mood and recommends perfect tracks via Spotify integration.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["AI-powered mood detection", "Spotify integration", "Animated music player", "Lyrics viewer", "Audio visualizer"]
+}
